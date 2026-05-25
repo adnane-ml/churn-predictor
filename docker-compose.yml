@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    container_name: churn_predictor_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+    restart: unless-stopped
